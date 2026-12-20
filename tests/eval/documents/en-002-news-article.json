@@ -1,0 +1,44 @@
+{
+  "id": "en-002-news-article",
+  "language": "en",
+  "description": "Local news article about a community project",
+  "text": "Library garden wins regional award\n\nThe community garden behind Maple Creek Public Library has been named the best volunteer project in the county. The garden was started three years ago by retired teacher Harold Whitcombe and his neighbour Elena Vasquez.\n\n\"We just wanted somewhere for kids to grow tomatoes,\" Whitcombe said. Vasquez, who now chairs the Maple Creek Garden Club, credits the more than 40 volunteers who water the beds every summer.\n\nThe award was presented by Councillor Janet Brooks. Anyone who wants to help can call the library at (555) 555-0147.",
+  "entities": [
+    {
+      "text": "Maple Creek Public Library",
+      "type": "ORG"
+    },
+    {
+      "text": "Harold Whitcombe",
+      "type": "PERSON",
+      "group": "whitcombe"
+    },
+    {
+      "text": "Whitcombe",
+      "type": "PERSON",
+      "group": "whitcombe"
+    },
+    {
+      "text": "Elena Vasquez",
+      "type": "PERSON",
+      "group": "vasquez"
+    },
+    {
+      "text": "Vasquez",
+      "type": "PERSON",
+      "group": "vasquez"
+    },
+    {
+      "text": "Maple Creek Garden Club",
+      "type": "ORG"
+    },
+    {
+      "text": "Janet Brooks",
+      "type": "PERSON"
+    },
+    {
+      "text": "(555) 555-0147",
+      "type": "PHONE"
+    }
+  ]
+}

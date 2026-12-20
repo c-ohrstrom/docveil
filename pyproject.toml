@@ -1,0 +1,76 @@
+[project]
+name = "docveil-workspace"
+version = "0.0.0"
+description = "Workspace root for the docveil packages (not published)."
+requires-python = ">=3.11"
+dependencies = ["docveil", "docveil-core", "docveil-llm"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+docveil = { workspace = true }
+docveil-core = { workspace = true }
+docveil-llm = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+    "ruff>=0.8",
+]
+
+# --- ruff -------------------------------------------------------------------
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "B",        # bugbear
+    "UP",       # pyupgrade
+    "SIM",      # simplify
+    "RUF",      # ruff-specific
+    "PT",       # pytest style
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["docveil_cli", "docveil_core", "docveil_llm"]
+
+# --- mypy -------------------------------------------------------------------
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+plugins = ["pydantic.mypy"]
+mypy_path = [
+    "packages/docveil-llm/src",
+    "packages/docveil-core/src",
+    "packages/docveil/src",
+]
+files = ["packages", "tests"]
+explicit_package_bases = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true
+
+# --- pytest -----------------------------------------------------------------
+
+[tool.pytest.ini_options]
+testpaths = ["packages", "tests"]
+pythonpath = ["."]
+addopts = ["--import-mode=importlib", "--strict-markers"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

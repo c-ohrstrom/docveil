@@ -4,10 +4,10 @@ Providers come before local runtime management: the whole pipeline can be built 
 
 ## M0 – Repo setup
 
-- [ ] uv workspace with `packages/docveil-llm`, `packages/docveil-core`, `packages/docveil`
-- [ ] ruff, mypy, pytest configured at the root
-- [ ] CI (GitHub Actions): lint, type check, tests on macOS and Linux
-- [ ] `tests/eval/` skeleton with a first handful of labelled synthetic documents in English and Swedish
+- [x] uv workspace with `packages/docveil-llm`, `packages/docveil-core`, `packages/docveil`
+- [x] ruff, mypy, pytest configured at the root
+- [x] CI (GitHub Actions): lint, type check, tests on macOS and Linux
+- [x] `tests/eval/` skeleton with a first handful of labelled synthetic documents in English and Swedish
 
 ## M1 – `docveil-llm` providers
 

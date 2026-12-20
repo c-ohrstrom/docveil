@@ -1,0 +1,26 @@
+[project]
+name = "docveil"
+version = "0.0.1"
+description = "Find and replace identifying information in documents, locally by default."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "docveil-core",
+    "docveil-llm",
+    "rich>=13.9",
+    "typer>=0.12",
+]
+
+[project.scripts]
+docveil = "docveil_cli.main:app"
+
+[tool.uv.sources]
+docveil-core = { workspace = true }
+docveil-llm = { workspace = true }
+
+[tool.uv.build-backend]
+module-name = "docveil_cli"
+
+[build-system]
+requires = ["uv_build>=0.5,<0.15"]
+build-backend = "uv_build"

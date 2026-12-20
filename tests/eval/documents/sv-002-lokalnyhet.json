@@ -1,0 +1,38 @@
+{
+  "id": "sv-002-lokalnyhet",
+  "language": "sv",
+  "description": "Lokal nyhetsartikel om ett företag",
+  "text": "Snickerifirma växer i Hudiksvall\n\nFamiljeföretaget Granbacka Snickeri AB (org.nr 556874-1200) anställer fem nya snickare i vår. Företaget grundades av Anders Granbacka, som i dag driver det tillsammans med dottern Sofia.\n\n– Vi har aldrig haft så mycket att göra, säger Sofia Granbacka. Hon räknar med att verkstaden i Näsviken behöver byggas ut redan nästa år.",
+  "entities": [
+    {
+      "text": "Hudiksvall",
+      "type": "LOCATION"
+    },
+    {
+      "text": "Granbacka Snickeri AB",
+      "type": "ORG"
+    },
+    {
+      "text": "556874-1200",
+      "type": "ID_NUMBER"
+    },
+    {
+      "text": "Anders Granbacka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sofia Granbacka",
+      "type": "PERSON",
+      "group": "sofia"
+    },
+    {
+      "text": "Sofia",
+      "type": "PERSON",
+      "group": "sofia"
+    },
+    {
+      "text": "Näsviken",
+      "type": "LOCATION"
+    }
+  ]
+}

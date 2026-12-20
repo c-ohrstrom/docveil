@@ -1,0 +1,48 @@
+{
+  "id": "en-003-hr-email",
+  "language": "en",
+  "description": "Internal HR email about an employee transfer",
+  "text": "From: Thomas Reed <thomas.reed@example.org>\nTo: Payroll\nSubject: Transfer – Aisha Karimi\n\nHi all,\n\nAisha Karimi (employee ID BX-20417) moves from our Bristol office to the Cardiff team on 1 May. Her new manager will be Owen Price. Please update her cost centre and make sure Aisha keeps her current leave balance.\n\nThanks,\nThomas",
+  "entities": [
+    {
+      "text": "Thomas Reed",
+      "type": "PERSON",
+      "group": "reed"
+    },
+    {
+      "text": "Thomas",
+      "type": "PERSON",
+      "group": "reed"
+    },
+    {
+      "text": "thomas.reed@example.org",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Aisha Karimi",
+      "type": "PERSON",
+      "group": "karimi"
+    },
+    {
+      "text": "Aisha",
+      "type": "PERSON",
+      "group": "karimi"
+    },
+    {
+      "text": "BX-20417",
+      "type": "ID_NUMBER"
+    },
+    {
+      "text": "Bristol",
+      "type": "LOCATION"
+    },
+    {
+      "text": "Cardiff",
+      "type": "LOCATION"
+    },
+    {
+      "text": "Owen Price",
+      "type": "PERSON"
+    }
+  ]
+}
