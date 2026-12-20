@@ -1,0 +1,51 @@
+{
+  "id": "sv-001-tjansteanteckning",
+  "language": "sv",
+  "description": "Tjänsteanteckning från en kommunal förvaltning",
+  "text": "Tjänsteanteckning\n\nDen 3 februari ringde Karin Lindqvist, personnummer 19850612-4323, till socialförvaltningen i Västerås stad. Lindqvist ville veta hur hennes ansökan om bostadsanpassning för lägenheten på Björkgatan 12 i Västerås hanteras.\n\nHandläggare Mats Ekström lovade att återkomma senast fredag. Karin nås på 070-174 06 42 eller karin.lindqvist@example.com.",
+  "entities": [
+    {
+      "text": "Karin Lindqvist",
+      "type": "PERSON",
+      "group": "lindqvist"
+    },
+    {
+      "text": "Lindqvist",
+      "type": "PERSON",
+      "group": "lindqvist"
+    },
+    {
+      "text": "Karin",
+      "type": "PERSON",
+      "group": "lindqvist"
+    },
+    {
+      "text": "19850612-4323",
+      "type": "ID_NUMBER"
+    },
+    {
+      "text": "Västerås stad",
+      "type": "ORG"
+    },
+    {
+      "text": "Björkgatan 12",
+      "type": "LOCATION"
+    },
+    {
+      "text": "Västerås",
+      "type": "LOCATION"
+    },
+    {
+      "text": "Mats Ekström",
+      "type": "PERSON"
+    },
+    {
+      "text": "070-174 06 42",
+      "type": "PHONE"
+    },
+    {
+      "text": "karin.lindqvist@example.com",
+      "type": "EMAIL"
+    }
+  ]
+}

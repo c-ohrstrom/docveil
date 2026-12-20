@@ -1,0 +1,48 @@
+{
+  "id": "sv-003-mote-protokoll",
+  "language": "sv",
+  "description": "Protokoll från ett föreningsmöte",
+  "text": "Protokoll, styrelsemöte i Bostadsrättsföreningen Lärkan\n\nNärvarande: Erik Johansson (ordförande), Leila Haddad, Gustav Nyberg.\n\n§ 1. Ordföranden öppnade mötet.\n§ 2. Haddad redovisade att fasadrenoveringen på Lärkvägen 4 blir klar i juni.\n§ 3. Nyberg tar kontakt med medlemmen i lägenhet 1103, personnummer 880204-5172, om obetalda avgifter.\n\nVid protokollet: Leila Haddad, leila.haddad@example.org",
+  "entities": [
+    {
+      "text": "Bostadsrättsföreningen Lärkan",
+      "type": "ORG"
+    },
+    {
+      "text": "Erik Johansson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leila Haddad",
+      "type": "PERSON",
+      "group": "haddad"
+    },
+    {
+      "text": "Haddad",
+      "type": "PERSON",
+      "group": "haddad"
+    },
+    {
+      "text": "Gustav Nyberg",
+      "type": "PERSON",
+      "group": "nyberg"
+    },
+    {
+      "text": "Nyberg",
+      "type": "PERSON",
+      "group": "nyberg"
+    },
+    {
+      "text": "Lärkvägen 4",
+      "type": "LOCATION"
+    },
+    {
+      "text": "880204-5172",
+      "type": "ID_NUMBER"
+    },
+    {
+      "text": "leila.haddad@example.org",
+      "type": "EMAIL"
+    }
+  ]
+}

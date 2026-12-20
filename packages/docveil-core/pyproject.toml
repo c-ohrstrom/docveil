@@ -1,0 +1,22 @@
+[project]
+name = "docveil-core"
+version = "0.0.1"
+description = "Anonymization logic for docveil: documents, detection, merging and replacement."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "docveil-llm",
+    "pydantic>=2.9",
+]
+
+# Extras planned in the roadmap (added when their milestone starts):
+#   [ner]  (M5): gliner
+#   [docx] (M6): python-docx
+#   [pdf]  (M6): PDF redaction library (licence still open)
+
+[tool.uv.sources]
+docveil-llm = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.5,<0.15"]
+build-backend = "uv_build"

@@ -1,0 +1,58 @@
+{
+  "id": "en-001-incident-report",
+  "language": "en",
+  "description": "Workplace incident report from a UK warehouse",
+  "text": "Incident report – 14 March\n\nAt approximately 09:40, forklift operator Margaret Holloway reported a near miss in aisle 7 of the Harlow Logistics depot on Fenwick Road, Leeds. Ms Holloway stated that a pallet fell from the upper rack while her colleague Daniel Okafor was restocking.\n\nShift supervisor Priya Raman was informed at 09:52 and closed the aisle. Mr Okafor was not injured. Raman has asked facilities to inspect all racks before Friday.\n\nQuestions about this report can be sent to p.raman@example.com or 07700 900461.",
+  "entities": [
+    {
+      "text": "Margaret Holloway",
+      "type": "PERSON",
+      "group": "holloway"
+    },
+    {
+      "text": "Ms Holloway",
+      "type": "PERSON",
+      "group": "holloway"
+    },
+    {
+      "text": "Daniel Okafor",
+      "type": "PERSON",
+      "group": "okafor"
+    },
+    {
+      "text": "Mr Okafor",
+      "type": "PERSON",
+      "group": "okafor"
+    },
+    {
+      "text": "Priya Raman",
+      "type": "PERSON",
+      "group": "raman"
+    },
+    {
+      "text": "Raman",
+      "type": "PERSON",
+      "group": "raman"
+    },
+    {
+      "text": "Harlow Logistics",
+      "type": "ORG"
+    },
+    {
+      "text": "Fenwick Road",
+      "type": "LOCATION"
+    },
+    {
+      "text": "Leeds",
+      "type": "LOCATION"
+    },
+    {
+      "text": "p.raman@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "07700 900461",
+      "type": "PHONE"
+    }
+  ]
+}
