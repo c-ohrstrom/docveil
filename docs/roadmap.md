@@ -11,12 +11,12 @@ Providers come before local runtime management: the whole pipeline can be built 
 
 ## M1 – `docveil-llm` providers
 
-- [ ] `Message`, `Capabilities`, error hierarchy
-- [ ] `LLMProvider` protocol
-- [ ] Provider string parsing (`spec.py`) and `get_provider()`
-- [ ] `openai_compat` adapter with retries and error mapping
-- [ ] `complete_json` with native schema support and prompt fallback
-- [ ] Tests with mocked HTTP; optional integration test against LM Studio or `llama-server`
+- [x] `Message`, `Capabilities`, error hierarchy
+- [x] `LLMProvider` protocol
+- [x] Provider string parsing (`spec.py`) and `get_provider()`
+- [x] `openai_compat` adapter with retries and error mapping
+- [x] `complete_json` with native schema support and prompt fallback
+- [x] Tests with mocked HTTP; optional integration test against LM Studio or `llama-server`
 
 ## M2 – `docveil-core` MVP
 

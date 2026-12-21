@@ -79,7 +79,9 @@ openai-compat:http://gpu-box:8000/v1#<model>  # any compatible endpoint
 The default (no `--provider`) is the managed local runtime from `ensure_local()`; see below.
 
 - `spec.py` parses these into a provider config. The local shortcuts are `openai_compat` with a default URL.
-- API keys come from environment variables or the OS keychain. They are never stored in config files.
+- API keys come from environment variables or the OS keychain. They are never stored in config files. `openai:` reads `OPENAI_API_KEY`, `anthropic:` reads `ANTHROPIC_API_KEY`, and `openai-compat:` reads the optional `DOCVEIL_OPENAI_COMPAT_API_KEY` (never the OpenAI key, so it is not sent to an arbitrary server). Keychain support comes later.
+- `context_tokens` defaults to 8192 until it is read from the runtime (M4); callers can override it.
+- `structured_output` is on for LM Studio, llama.cpp, Ollama and OpenAI, and off for generic `openai-compat:` endpoints unless the caller turns it on.
 - `is_local` is true for the local shortcuts and for `openai-compat:` endpoints on localhost; false otherwise. A config flag can mark a self-hosted endpoint as trusted.
 
 ## Local runtime management (`docveil_llm.local`)
